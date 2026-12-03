@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Euclidean Algorithm
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -40,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
