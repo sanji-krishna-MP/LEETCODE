@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
@@ -46,4 +47,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
