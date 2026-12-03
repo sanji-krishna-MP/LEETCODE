@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
+| [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Stack
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
