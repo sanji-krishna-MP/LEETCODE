@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
+| [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Dynamic Programming
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
+| [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 | [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
