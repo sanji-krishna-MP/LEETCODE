@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 | [2390-removing-stars-from-a-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
@@ -67,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
