@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
+| [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Dynamic Programming
@@ -76,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0020-valid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
