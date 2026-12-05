@@ -39,17 +39,17 @@ In...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Recursive Backtracking
 
 - **Language:** Python3
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** Exponential O(2^(n+m)) in worst case
+- **Space Complexity:** O(n+m) due to recursion stack depth
 - **LeetCode Stats:** Runtime 6623 ms, Memory 18.8 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The algorithm checks if the first characters match (or pattern has '.'). If the next pattern character is '*', it recursively tries two options: skip the '*' and its preceding character, or consume a matching character from the string and keep the pattern. If no '*', it simply consumes both first characters and recurses. Base case: empty pattern matches only empty string.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
