@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0595-big-countries",
+  "problemId": "595",
+  "title": "Big Countries",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/big-countries/",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-05T16:31:08.204Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "0595-big-countries/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-05T16:31:08.201Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "295aec998a00efa34f0b7ce802f9c3f167e771468d54cd198b54b0cb98f4f655"
+    }
+  ]
+}
