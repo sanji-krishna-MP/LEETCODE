@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/find-customer-referee",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-05T16:22:25.141Z",
+  "lastUpdated": "2026-12-05T16:22:55.726Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Simple Filtering",
       "filename": "v1_solution.sql",
       "filePath": "0584-find-customer-referee/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-05T16:22:25.138Z",
       "runtime": "442 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "The query scans each row of the Customer table once to evaluate the WHERE condition (referee_id != 2 OR referee_id IS NULL). In the worst case without an index, this is a full table scan of N rows. Only constant extra space is used beyond the output result set.",
+      "aiExplanation": "The solution directly selects customer names from the Customer table where the referee_id is either not equal to 2 or is NULL (indicating no referee). This matches the problem requirement to find all customers who were not referred by the customer with id = 2. The query uses a simple WHERE clause with an OR condition to handle both cases in a single pass.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "94b3403ed4283c74e2667505512f8963e658f73d53aafb2249342ba1002ce78a"
     }
   ]
