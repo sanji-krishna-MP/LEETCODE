@@ -35,16 +35,16 @@ A country is big if:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Full Table Scan with Filtering
 
 - **Language:** MySQL
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(1)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution selects the name, population, and area columns from the World table where either the population is at least 25 million or the area is at least 3 million square kilometers. The database engine checks each row against these conditions and returns the matching rows. This is a straightforward filtering operation with no joins or complex computations.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
