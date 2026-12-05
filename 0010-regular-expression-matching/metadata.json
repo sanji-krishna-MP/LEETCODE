@@ -12,7 +12,7 @@
   "url": "https://leetcode.com/problems/regular-expression-matching",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-05T13:35:42.091Z",
+  "lastUpdated": "2026-12-05T13:36:02.793Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -26,7 +26,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Recursive Backtracking",
       "filename": "v1_solution.py",
       "filePath": "0010-regular-expression-matching/solutions/v1_solution.py",
       "language": "Python3",
@@ -37,12 +37,12 @@
       "createdAt": "2026-12-05T13:35:42.091Z",
       "runtime": "6623 ms",
       "memory": "18.8 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "Exponential O(2^(n+m)) in worst case",
+      "spaceComplexity": "O(n+m) due to recursion stack depth",
+      "complexityReasoning": "Without memoization, each '*' in the pattern creates two recursive branches (skip the '*' or consume a character), leading to an exponential number of calls in the worst case. The recursion depth is bounded by the sum of the lengths of s and p, giving linear space complexity.",
+      "aiExplanation": "The algorithm checks if the first characters match (or pattern has '.'). If the next pattern character is '*', it recursively tries two options: skip the '*' and its preceding character, or consume a matching character from the string and keep the pattern. If no '*', it simply consumes both first characters and recurses. Base case: empty pattern matches only empty string.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "c46a58d294353623be32f51e1add355d1a4f13d437ab63af532bd29d86869010"
     }
   ]
