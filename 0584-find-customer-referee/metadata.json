@@ -10,15 +10,15 @@
   "url": "https://leetcode.com/problems/find-customer-referee",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-05T16:22:55.726Z",
+  "lastUpdated": "2026-12-05T16:24:05.681Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
-    "importantObservations": "",
+    "importantObservations": "We need to treate null not normally..",
     "keyConcepts": "",
-    "mistakesMade": "",
-    "updatedAt": null,
-    "whatILearned": ""
+    "mistakesMade": "The mistake is for null we need to mention \"is null\" in where clause \nbut i mentioned like ( referee_id = null )",
+    "updatedAt": "2026-12-05T16:24:03.059Z",
+    "whatILearned": "Tried by my own but one mistake made"
   },
   "versions": [
     {
