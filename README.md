@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
@@ -63,11 +64,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -87,4 +90,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
