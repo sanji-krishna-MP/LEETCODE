@@ -67,13 +67,18 @@ _Add another approach to compare solutions._
 <!-- LEETHUB:NOTES_LEARNED_START -->
 ## What I Learned
 
-_Add your personal learning notes here._
+Tried by my own but one mistake made
 <!-- LEETHUB:NOTES_LEARNED_END -->
 
 <!-- LEETHUB:NOTES_MISTAKES_START -->
 ## Mistakes and Observations
 
-_Record edge cases, mistakes, and key observations here._
+**Mistakes Made:**
+The mistake is for null we need to mention "is null" in where clause 
+but i mentioned like ( referee_id = null )
+
+**Important Observations:**
+We need to treate null not normally..
 <!-- LEETHUB:NOTES_MISTAKES_END -->
 
 <!-- LEETHUB:TAKEAWAY_START -->
