@@ -43,17 +43,17 @@ Input:...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Simple Filtering
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 442 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution directly selects customer names from the Customer table where the referee_id is either not equal to 2 or is NULL (indicating no referee). This matches the problem requirement to find all customers who were not referred by the customer with id = 2. The query uses a simple WHERE clause with an OR condition to handle both cases in a single pass.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
