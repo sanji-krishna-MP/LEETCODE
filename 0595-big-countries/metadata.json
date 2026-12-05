@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/big-countries/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-05T16:31:08.204Z",
+  "lastUpdated": "2026-12-05T16:31:26.244Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Full Table Scan with Filtering",
       "filename": "v1_solution.sql",
       "filePath": "0595-big-countries/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-05T16:31:08.201Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "The query scans each row of the World table once to evaluate the WHERE conditions (population >= 25000000 OR area >= 3000000). In the worst case, all N rows are examined. Only a constant amount of extra space is used for processing each row, and the result set size is not counted as auxiliary space.",
+      "aiExplanation": "The solution selects the name, population, and area columns from the World table where either the population is at least 25 million or the area is at least 3 million square kilometers. The database engine checks each row against these conditions and returns the matching rows. This is a straightforward filtering operation with no joins or complex computations.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "295aec998a00efa34f0b7ce802f9c3f167e771468d54cd198b54b0cb98f4f655"
     }
   ]
