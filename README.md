@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0001-two-sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
