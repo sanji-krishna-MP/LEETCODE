@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0010-regular-expression-matching",
+  "problemId": "10",
+  "title": "Regular Expression Matching",
+  "difficulty": "Hard",
+  "topics": [
+    "String",
+    "Dynamic Programming",
+    "Recursion"
+  ],
+  "url": "https://leetcode.com/problems/regular-expression-matching",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-05T13:35:42.091Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.py",
+      "filePath": "0010-regular-expression-matching/solutions/v1_solution.py",
+      "language": "Python3",
+      "extension": ".py",
+      "submissionId": "2210004485",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-05T13:35:42.091Z",
+      "runtime": "6623 ms",
+      "memory": "18.8 MB",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "c46a58d294353623be32f51e1add355d1a4f13d437ab63af532bd29d86869010"
+    }
+  ]
+}
