@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -62,12 +64,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
