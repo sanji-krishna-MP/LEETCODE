@@ -52,12 +52,29 @@ In...
 The algorithm checks if the first characters match (or pattern has '.'). If the next pattern character is '*', it recursively tries two options: skip the '*' and its preceding character, or consume a matching character from the string and keep the pattern. If no '*', it simply consumes both first characters and recurses. Base case: empty pattern matches only empty string.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
+
+### V2 - Solution
+
+- **Language:** Python3
+- **Submission Status:** Accepted
+- **Time Complexity:** _Pending analysis_
+- **Space Complexity:** _Pending analysis_
+- **LeetCode Stats:** Runtime 6 ms, Memory 19.3 MB
+
+**Explanation:**
+
+_No AI explanation added yet._
+
+**Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
 <!-- LEETHUB:HISTORY_END -->
 
 <!-- LEETHUB:COMPARISON_START -->
 ## Version Comparison
 
-_Add another approach to compare solutions._
+| Version | Approach | Language | Time | Space | Status |
+| --- | --- | --- | --- | --- | --- |
+| V1 | Recursive Backtracking | Python3 | Exponential O(2^(n+m)) in worst case | O(n+m) due to recursion stack depth | Accepted |
+| V2 | Solution | Python3 | - | - | Accepted |
 <!-- LEETHUB:COMPARISON_END -->
 
 <!-- LEETHUB:NOTES_LEARNED_START -->
