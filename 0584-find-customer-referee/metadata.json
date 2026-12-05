@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0584-find-customer-referee",
+  "problemId": "584",
+  "title": "Find Customer Referee",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/find-customer-referee",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-05T16:22:25.141Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "0584-find-customer-referee/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2210193292",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-05T16:22:25.138Z",
+      "runtime": "442 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "94b3403ed4283c74e2667505512f8963e658f73d53aafb2249342ba1002ce78a"
+    }
+  ]
+}
