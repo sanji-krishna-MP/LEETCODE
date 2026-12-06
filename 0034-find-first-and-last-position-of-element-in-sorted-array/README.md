@@ -50,12 +50,12 @@ Constraints:
 
 - **Language:** Python
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(log n)
+- **Space Complexity:** O(1)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution finds the first position of the target using a lower-bound binary search (first index where value >= target). Then it finds the upper bound (first index where value > target) with another binary search. If the target exists, the range is from the lower bound to upper bound minus one. If the target is not found, it returns [-1, -1].
 
 **Source Code:** [solutions/v1_optimised_version.py](solutions/v1_optimised_version.py)
 <!-- LEETHUB:HISTORY_END -->
