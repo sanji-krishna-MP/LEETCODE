@@ -9,9 +9,9 @@
     "Binary Search"
   ],
   "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
-  "nextVersion": 1,
+  "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-06T04:05:01.179Z",
+  "lastUpdated": "2026-12-06T04:05:07.510Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -21,5 +21,28 @@
     "updatedAt": "2026-12-06T04:04:59.358Z",
     "whatILearned": ""
   },
-  "versions": []
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "OPTIMISED VERSION",
+      "filename": "v1_optimised_version.py",
+      "filePath": "0034-find-first-and-last-position-of-element-in-sorted-array/solutions/v1_optimised_version.py",
+      "language": "Python",
+      "extension": ".py",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-06T04:05:07.507Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "c1e90444b22e56a80cebc19385b8623e96cba8587aea5b00ef626dd8fb3d51d0"
+    }
+  ]
 }
