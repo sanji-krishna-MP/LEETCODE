@@ -46,7 +46,18 @@ Constraints:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-_No solutions saved yet._
+### V1 - OPTIMISED VERSION
+
+- **Language:** Python
+- **Submission Status:** Manual Save
+- **Time Complexity:** _Pending analysis_
+- **Space Complexity:** _Pending analysis_
+
+**Explanation:**
+
+_No AI explanation added yet._
+
+**Source Code:** [solutions/v1_optimised_version.py](solutions/v1_optimised_version.py)
 <!-- LEETHUB:HISTORY_END -->
 
 <!-- LEETHUB:COMPARISON_START -->
