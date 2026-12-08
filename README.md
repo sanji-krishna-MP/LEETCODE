@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0739-daily-temperatures) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1480-running-sum-of-1d-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -124,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0128-longest-consecutive-sequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
