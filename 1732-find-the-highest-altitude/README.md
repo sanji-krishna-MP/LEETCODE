@@ -31,17 +31,17 @@ Explanation: The altitudes are [0,-4,-7,-9,-10,-6,-3,-1]. The highest is 0....
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Prefix Sum / Running Sum
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(n)
 - **LeetCode Stats:** Runtime 1 ms, Memory 11.9 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution calculates the altitude after each gain by building a prefix sum array. It starts with the first gain, then each subsequent altitude is the previous altitude plus the current gain. A starting altitude of 0 is inserted at the front, and the maximum value in this altitude array is returned as the highest altitude reached.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
