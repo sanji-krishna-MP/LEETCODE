@@ -12,7 +12,7 @@
   "url": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-08T14:14:16.735Z",
+  "lastUpdated": "2026-12-08T14:14:53.900Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -37,12 +37,12 @@
       "createdAt": "2026-12-08T14:14:16.732Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n^3)",
+      "spaceComplexity": "O(n)",
+      "complexityReasoning": "The two nested loops generate all O(n^2) subarrays. For each subarray, slicing arr[i:j] and summing it take O(k) time where k is the subarray length. Summing over all subarrays gives O(n^3) total time. The slicing creates temporary lists of size up to n, so the worst-case auxiliary space is O(n).",
+      "aiExplanation": "The solution iterates over every possible start index i and end index j to form each subarray. It checks if the subarray length is odd, and if so, it computes the sum of that subarray and adds it to a running total. This is done by creating a slice of the array for each subarray, which is straightforward but not the most efficient method.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "dadf0e7a22ea43850766f700d63fab73bc1ea4b91716e120bf2b5ad7cbd917be"
     }
   ]
