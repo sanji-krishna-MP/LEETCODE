@@ -44,17 +44,17 @@ The code checks every index i from 0 to n-1. For each i, it computes the sum of 
 
 **Source Code:** [solutions/v1_my_approcah_error_time_complexity.py](solutions/v1_my_approcah_error_time_complexity.py)
 
-### V2 - Solution
+### V2 - Prefix Sum (Single Pass)
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 5 ms, Memory 13.1 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+We calculate the total sum of all numbers. As we scan from left to right, we keep track of the sum of elements before the current index (left sum). The right sum is derived by subtracting the left sum and the current element from the total. If at any point the left and right sums are equal, the current index is the pivot. If the loop finishes without a match, we return -1.
 
 **Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
 <!-- LEETHUB:HISTORY_END -->
@@ -62,10 +62,12 @@ _No AI explanation added yet._
 <!-- LEETHUB:COMPARISON_START -->
 ## Version Comparison
 
-| Version | Approach | Language | Time | Space | Status |
-| --- | --- | --- | --- | --- | --- |
-| V1 | My approcah (ERROR TIME COMPLEXITY) | Python | O(n^2) | O(1) | Manual Save |
-| V2 | Solution | Python | - | - | Accepted |
+### Find Pivot Index: From O(n^2) to O(n) with Prefix Sum
+
+The initial solution used nested loops to compute left and right sums for each index, resulting in O(n^2) time. The optimized version precomputes the total sum and maintains a running left sum, allowing O(1) right sum calculation per index, reducing time to O(n) with constant space.
+- **What Changed:** Replaced nested loops with a single pass using prefix sum technique. Instead of recalculating left and right sums from scratch for each index, we compute total sum once and update left sum incrementally. Right sum is derived as total - left - current element.
+- **Complexity Trade-off:** Time complexity improved from O(n^2) to O(n). Space complexity remains O(1).
+- **Concept Learned:** Prefix sum (or running sum) technique to avoid repeated summation. By maintaining a cumulative sum and using total sum, we can compute required sums in constant time per iteration.
 <!-- LEETHUB:COMPARISON_END -->
 
 <!-- LEETHUB:NOTES_LEARNED_START -->
