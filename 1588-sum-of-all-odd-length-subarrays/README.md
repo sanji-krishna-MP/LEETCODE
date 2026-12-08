@@ -49,12 +49,12 @@ Input: arr = [10...
 
 - **Language:** Python
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n^3)
+- **Space Complexity:** O(n)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution iterates over every possible start index i and end index j to form each subarray. It checks if the subarray length is odd, and if so, it computes the sum of that subarray and adds it to a running total. This is done by creating a slice of the array for each subarray, which is straightforward but not the most efficient method.
 
 **Source Code:** [solutions/v1_brute_force_approach.py](solutions/v1_brute_force_approach.py)
 <!-- LEETHUB:HISTORY_END -->
