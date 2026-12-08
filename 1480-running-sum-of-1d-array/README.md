@@ -44,17 +44,17 @@ Constraints:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Prefix Sum (Iterative)
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(n)
 - **LeetCode Stats:** Runtime 1 ms, Memory 12.4 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution builds the running sum array by first setting the initial element equal to the first number. Then, for each subsequent index, it adds the current number to the previous running sum. This effectively computes the prefix sums in a single pass, storing each cumulative total in the result array.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
