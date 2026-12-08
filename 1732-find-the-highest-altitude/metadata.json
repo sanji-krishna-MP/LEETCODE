@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/find-the-highest-altitude",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-08T09:13:04.298Z",
+  "lastUpdated": "2026-12-08T09:13:31.911Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -25,7 +25,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Prefix Sum / Running Sum",
       "filename": "v1_solution.py",
       "filePath": "1732-find-the-highest-altitude/solutions/v1_solution.py",
       "language": "Python",
@@ -36,12 +36,12 @@
       "createdAt": "2026-12-08T09:13:04.296Z",
       "runtime": "1 ms",
       "memory": "11.9 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "complexityReasoning": "The algorithm iterates through the gain array once to compute prefix sums (O(n)), inserts a 0 at the beginning of the array (O(n) due to shifting), and then finds the maximum value (O(n)). The total time is linear. An auxiliary array of size n+1 is used, resulting in O(n) space.",
+      "aiExplanation": "The solution calculates the altitude after each gain by building a prefix sum array. It starts with the first gain, then each subsequent altitude is the previous altitude plus the current gain. A starting altitude of 0 is inserted at the front, and the maximum value in this altitude array is returned as the highest altitude reached.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "f2d0983bd9762a5df924715037f2dc4c6159d4d2bf7bb108155b4d068de217cc"
     }
   ]
