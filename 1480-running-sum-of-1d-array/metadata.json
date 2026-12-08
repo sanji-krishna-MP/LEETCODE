@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/running-sum-of-1d-array",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-08T07:13:49.839Z",
+  "lastUpdated": "2026-12-08T07:14:19.228Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -25,7 +25,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Prefix Sum (Iterative)",
       "filename": "v1_solution.py",
       "filePath": "1480-running-sum-of-1d-array/solutions/v1_solution.py",
       "language": "Python",
@@ -36,12 +36,12 @@
       "createdAt": "2026-12-08T07:13:49.837Z",
       "runtime": "1 ms",
       "memory": "12.4 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)",
+      "complexityReasoning": "The algorithm iterates through the input array once, performing constant-time operations per element. It allocates a new array of the same size to store the running sums, resulting in linear space usage.",
+      "aiExplanation": "The solution builds the running sum array by first setting the initial element equal to the first number. Then, for each subsequent index, it adds the current number to the previous running sum. This effectively computes the prefix sums in a single pass, storing each cumulative total in the result array.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "dba72c01ffcb9fa3f5ab6390a2515a9f8f6e1ade50370924af24bb5b1095c99e"
     }
   ]
