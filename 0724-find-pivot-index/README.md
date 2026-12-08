@@ -35,12 +35,12 @@ Left sum = nums[0] + nums[1] + nums[...
 
 - **Language:** Python
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n^2)
+- **Space Complexity:** O(1)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The code checks every index i from 0 to n-1. For each i, it computes the sum of elements before i (t1) and after i (t2) by iterating through the array with two separate loops. If t1 equals t2, i is a pivot index and is returned immediately. If no pivot is found after all indices are checked, the function returns -1.
 
 **Source Code:** [solutions/v1_my_approcah_error_time_complexity.py](solutions/v1_my_approcah_error_time_complexity.py)
 <!-- LEETHUB:HISTORY_END -->
