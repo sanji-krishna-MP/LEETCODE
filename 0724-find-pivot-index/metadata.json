@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/find-pivot-index/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-08T08:26:10.868Z",
+  "lastUpdated": "2026-12-08T08:26:30.736Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -36,12 +36,12 @@
       "createdAt": "2026-12-08T08:26:10.864Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n^2)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "For each of the n indices, the algorithm sums the left subarray (up to i elements) and the right subarray (up to n-i-1 elements) using two inner loops. In the worst case, this results in roughly n^2/2 total additions, giving quadratic time complexity. Only a constant number of integer variables are used, so space complexity is constant.",
+      "aiExplanation": "The code checks every index i from 0 to n-1. For each i, it computes the sum of elements before i (t1) and after i (t2) by iterating through the array with two separate loops. If t1 equals t2, i is a pivot index and is returned immediately. If no pivot is found after all indices are checked, the function returns -1.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "53226d6e2d96a26e2fa6163b109bf47804b2e69d32d1b6da6ae3a102c775a6ac"
     }
   ]
