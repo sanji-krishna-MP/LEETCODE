@@ -72,17 +72,17 @@ The solution iterates over all possible starting indices i. For each i, it consi
 
 **Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
 
-### V3 - Solution
+### V3 - Prefix Sum with Nested Loops
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n^2)
+- **Space Complexity:** O(n)
 - **LeetCode Stats:** Runtime 5 ms, Memory 12.1 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The algorithm first constructs a prefix sum array where each element at index i stores the sum of arr[0] through arr[i]. This allows the sum of any subarray arr[i:j] to be computed in constant time using prefix[j-1] - prefix[i-1] (with special handling for i=0). Then, it iterates over all possible start indices i and end indices j such that the length j-i is odd (by stepping j by 2). For each such subarray, it adds its sum to a running total, which is finally returned.
 
 **Source Code:** [solutions/v3_solution.py](solutions/v3_solution.py)
 <!-- LEETHUB:HISTORY_END -->
@@ -96,6 +96,13 @@ V2 optimizes the brute force approach by iterating only over odd-length subarray
 - **What Changed:** Inner loop changed from `for j in range(i+1, len(arr)+1)` with an if-check for odd length to `for j in range(i+1, len(arr)+1, 2)`, directly generating only odd-length subarrays. Removed the separate length calculation and condition. Variable renamed from `t` to `sub_sum`.
 - **Complexity Trade-off:** Time complexity remains O(n^3) asymptotically, but the number of subarrays summed is halved (only odd lengths), so practical runtime improves by ~2x. Space complexity remains O(n) due to slicing in `sum(arr[i:j])`, but V2 creates one slice per subarray instead of two (V1 created slices for both `len` and `sum`).
 - **Concept Learned:** Optimizing brute force by reducing the search space: using loop step to skip unnecessary iterations (even-length subarrays) and avoiding redundant computations (length check). Also highlights that slicing in Python creates new lists, impacting space complexity.
+
+### Sum of All Odd Length Subarrays: Brute Force to Prefix Sum Optimization
+
+The student improved the solution from a brute-force O(n^3) approach using array slicing to an O(n^2) approach using prefix sums. The new version precomputes prefix sums to calculate subarray sums in constant time, eliminating the innermost loop.
+- **What Changed:** Replaced repeated summing of subarrays (via slicing and sum()) with a prefix sum array.,The nested loops now only iterate over start and end indices, and subarray sum is computed in O(1) using prefix differences.,Added explicit prefix array of length n.
+- **Complexity Trade-off:** [object Object]
+- **Concept Learned:** Prefix sum technique for reducing subarray sum queries from O(k) to O(1), trading space for time. This is a fundamental optimization for range sum queries.
 <!-- LEETHUB:COMPARISON_END -->
 
 <!-- LEETHUB:NOTES_LEARNED_START -->
