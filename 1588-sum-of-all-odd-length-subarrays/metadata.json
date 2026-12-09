@@ -10,9 +10,9 @@
     "Prefix Sum"
   ],
   "url": "https://leetcode.com/problems/sum-of-all-odd-length-subarrays/",
-  "nextVersion": 2,
-  "revisitCount": 0,
-  "lastUpdated": "2026-12-08T14:14:53.900Z",
+  "nextVersion": 3,
+  "revisitCount": 1,
+  "lastUpdated": "2026-12-09T01:59:22.722Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -44,6 +44,28 @@
       "aiComparison": null,
       "aiStatus": "completed",
       "codeHash": "dadf0e7a22ea43850766f700d63fab73bc1ea4b91716e120bf2b5ad7cbd917be"
+    },
+    {
+      "versionNumber": 2,
+      "versionLabel": "V2",
+      "approachName": "Solution",
+      "filename": "v2_solution.py",
+      "filePath": "1588-sum-of-all-odd-length-subarrays/solutions/v2_solution.py",
+      "language": "Python",
+      "extension": ".py",
+      "submissionId": "2212750885",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-09T01:59:22.719Z",
+      "runtime": "19 ms",
+      "memory": "12.2 MB",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "3fa767e96a6f4e1b26616217a465d5e341acf285a08034dfcc0e98339b73bc8d"
     }
   ]
 }
