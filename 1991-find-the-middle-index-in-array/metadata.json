@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/find-the-middle-index-in-array",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-09T02:22:08.894Z",
+  "lastUpdated": "2026-12-09T02:22:34.979Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -25,7 +25,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Prefix Sum / Running Sum",
       "filename": "v1_solution.py",
       "filePath": "1991-find-the-middle-index-in-array/solutions/v1_solution.py",
       "language": "Python",
@@ -36,12 +36,12 @@
       "createdAt": "2026-12-09T02:22:08.891Z",
       "runtime": "0 ms",
       "memory": "12 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "The algorithm first computes the total sum of the array in O(n) time. Then it iterates through the array once, maintaining a running left sum and computing the right sum as total - left - current element. Both passes are linear, and only a few integer variables are used, so extra space is constant.",
+      "aiExplanation": "We calculate the total sum of the array. Then we walk through each index, keeping track of the sum of elements to the left (leftSum). For each index, the right sum is totalSum - leftSum - nums[i]. If leftSum equals rightSum, we have found the middle index and return it. If the loop finishes without a match, we return -1.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "27e3d8cb20f20eabddc1238ef7c619a29c30c274d5049d74aa1a8a83dee22d64"
     }
   ]
