@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1683-invalid-tweets",
+  "problemId": "1683",
+  "title": "Invalid Tweets",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/invalid-tweets/",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-09T16:38:35.063Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Brute Force Approach",
+      "filename": "v1_brute_force_approach.sql",
+      "filePath": "1683-invalid-tweets/solutions/v1_brute_force_approach.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-09T16:38:35.059Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "dead6652226a8351b41a7da49e0ca37619d04121e62b05201ac7e630202187f2"
+    }
+  ]
+}
