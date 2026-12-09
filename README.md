@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0584-find-customer-referee) |
+| [1148-article-views-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
 ## Bracket Sequences
 |  |
