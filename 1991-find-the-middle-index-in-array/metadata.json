@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1991-find-the-middle-index-in-array",
+  "problemId": "1991",
+  "title": "Find the Middle Index in Array",
+  "difficulty": "Easy",
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "url": "https://leetcode.com/problems/find-the-middle-index-in-array",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-09T02:22:08.894Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.py",
+      "filePath": "1991-find-the-middle-index-in-array/solutions/v1_solution.py",
+      "language": "Python",
+      "extension": ".py",
+      "submissionId": "2212758270",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-09T02:22:08.891Z",
+      "runtime": "0 ms",
+      "memory": "12 MB",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "27e3d8cb20f20eabddc1238ef7c619a29c30c274d5049d74aa1a8a83dee22d64"
+    }
+  ]
+}
