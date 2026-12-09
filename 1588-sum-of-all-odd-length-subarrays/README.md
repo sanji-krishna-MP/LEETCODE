@@ -57,12 +57,29 @@ Input: arr = [10...
 The solution iterates over every possible start index i and end index j to form each subarray. It checks if the subarray length is odd, and if so, it computes the sum of that subarray and adds it to a running total. This is done by creating a slice of the array for each subarray, which is straightforward but not the most efficient method.
 
 **Source Code:** [solutions/v1_brute_force_approach.py](solutions/v1_brute_force_approach.py)
+
+### V2 - Solution
+
+- **Language:** Python
+- **Submission Status:** Accepted
+- **Time Complexity:** _Pending analysis_
+- **Space Complexity:** _Pending analysis_
+- **LeetCode Stats:** Runtime 19 ms, Memory 12.2 MB
+
+**Explanation:**
+
+_No AI explanation added yet._
+
+**Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
 <!-- LEETHUB:HISTORY_END -->
 
 <!-- LEETHUB:COMPARISON_START -->
 ## Version Comparison
 
-_Add another approach to compare solutions._
+| Version | Approach | Language | Time | Space | Status |
+| --- | --- | --- | --- | --- | --- |
+| V1 | Brute force approach | Python | O(n^3) | O(n) | Manual Save |
+| V2 | Solution | Python | - | - | Accepted |
 <!-- LEETHUB:COMPARISON_END -->
 
 <!-- LEETHUB:NOTES_LEARNED_START -->
