@@ -58,17 +58,17 @@ The solution iterates over every possible start index i and end index j to form 
 
 **Source Code:** [solutions/v1_brute_force_approach.py](solutions/v1_brute_force_approach.py)
 
-### V2 - Solution
+### V2 - Brute Force with Nested Loops and Slicing
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n^3)
+- **Space Complexity:** O(1) auxiliary (or O(n) due to slicing)
 - **LeetCode Stats:** Runtime 19 ms, Memory 12.2 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution iterates over all possible starting indices i. For each i, it considers ending indices j such that the subarray length (j-i) is odd. It then slices the array from i to j, computes the sum of that slice, and accumulates it. This directly implements the definition but recomputes sums from scratch for each subarray.
 
 **Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
 <!-- LEETHUB:HISTORY_END -->
@@ -76,10 +76,12 @@ _No AI explanation added yet._
 <!-- LEETHUB:COMPARISON_START -->
 ## Version Comparison
 
-| Version | Approach | Language | Time | Space | Status |
-| --- | --- | --- | --- | --- | --- |
-| V1 | Brute force approach | Python | O(n^3) | O(n) | Manual Save |
-| V2 | Solution | Python | - | - | Accepted |
+### Sum of All Odd Length Subarrays
+
+V2 optimizes the brute force approach by iterating only over odd-length subarrays using a step of 2 in the inner loop, eliminating the need for an explicit length check and reducing the number of subarrays processed by half. Both versions remain O(n^3) time and O(n) auxiliary space due to slicing, but V2 has a lower constant factor.
+- **What Changed:** Inner loop changed from `for j in range(i+1, len(arr)+1)` with an if-check for odd length to `for j in range(i+1, len(arr)+1, 2)`, directly generating only odd-length subarrays. Removed the separate length calculation and condition. Variable renamed from `t` to `sub_sum`.
+- **Complexity Trade-off:** Time complexity remains O(n^3) asymptotically, but the number of subarrays summed is halved (only odd lengths), so practical runtime improves by ~2x. Space complexity remains O(n) due to slicing in `sum(arr[i:j])`, but V2 creates one slice per subarray instead of two (V1 created slices for both `len` and `sum`).
+- **Concept Learned:** Optimizing brute force by reducing the search space: using loop step to skip unnecessary iterations (even-length subarrays) and avoiding redundant computations (length check). Also highlights that slicing in Python creates new lists, impacting space complexity.
 <!-- LEETHUB:COMPARISON_END -->
 
 <!-- LEETHUB:NOTES_LEARNED_START -->
