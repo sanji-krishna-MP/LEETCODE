@@ -29,17 +29,17 @@ Explanation: The sum of the...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Prefix Sum / Running Sum
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 0 ms, Memory 12 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+We calculate the total sum of the array. Then we walk through each index, keeping track of the sum of elements to the left (leftSum). For each index, the right sum is totalSum - leftSum - nums[i]. If leftSum equals rightSum, we have found the middle index and return it. If the loop finishes without a match, we return -1.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
