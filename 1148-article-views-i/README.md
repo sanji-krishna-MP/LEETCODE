@@ -31,17 +31,17 @@ Write a solution to find all the authors that viewed at least one of their own a
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Filter and Deduplicate
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N log N) (or O(N) with hash-based distinct)
+- **Space Complexity:** O(K) where K is the number of matching authors
 - **LeetCode Stats:** Runtime 482 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution selects rows where the author viewed their own article by comparing `author_id` and `viewer_id`. It then removes duplicate author IDs with `DISTINCT` so each author appears only once. Finally, the results are ordered by `author_id` as required. This single‑pass filter plus deduplication yields the list of authors who have viewed their own articles.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
