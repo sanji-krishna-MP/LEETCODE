@@ -3,7 +3,7 @@
 
 - **Difficulty:** Easy
 - **Topics:** Array, Math, Prefix Sum
-- **Problem Link:** [LeetCode](https://leetcode.com/problems/sum-of-all-odd-length-subarrays/)
+- **Problem Link:** [LeetCode](https://leetcode.com/problems/sum-of-all-odd-length-subarrays)
 <!-- LEETHUB:HEADER_END -->
 
 <!-- LEETHUB:UNDERSTANDING_START -->
@@ -71,6 +71,20 @@ The solution iterates over every possible start index i and end index j to form 
 The solution iterates over all possible starting indices i. For each i, it considers ending indices j such that the subarray length (j-i) is odd. It then slices the array from i to j, computes the sum of that slice, and accumulates it. This directly implements the definition but recomputes sums from scratch for each subarray.
 
 **Source Code:** [solutions/v2_solution.py](solutions/v2_solution.py)
+
+### V3 - Solution
+
+- **Language:** Python
+- **Submission Status:** Accepted
+- **Time Complexity:** _Pending analysis_
+- **Space Complexity:** _Pending analysis_
+- **LeetCode Stats:** Runtime 5 ms, Memory 12.1 MB
+
+**Explanation:**
+
+_No AI explanation added yet._
+
+**Source Code:** [solutions/v3_solution.py](solutions/v3_solution.py)
 <!-- LEETHUB:HISTORY_END -->
 
 <!-- LEETHUB:COMPARISON_START -->
