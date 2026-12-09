@@ -35,12 +35,12 @@ Return the result t...
 
 - **Language:** MySQL
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(1) auxiliary
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution retrieves tweet IDs from the tweets table where the content's character length is greater than 15. It uses the CHAR_LENGTH function to measure the string length and applies a WHERE clause to filter the rows. This is a simple, direct scan of the table with a single condition.
 
 **Source Code:** [solutions/v1_brute_force_approach.sql](solutions/v1_brute_force_approach.sql)
 <!-- LEETHUB:HISTORY_END -->
