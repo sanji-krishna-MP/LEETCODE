@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/invalid-tweets/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-09T16:38:35.063Z",
+  "lastUpdated": "2026-12-09T16:38:59.966Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-09T16:38:35.059Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(1) auxiliary",
+      "complexityReasoning": "The query examines each row in the tweets table once to compute the length of the content column and compare it to 15. No indexes or joins are used, so the time scales linearly with the number of rows N. Only a constant amount of extra memory is needed for the scan and filter operations, not counting the output result set.",
+      "aiExplanation": "The solution retrieves tweet IDs from the tweets table where the content's character length is greater than 15. It uses the CHAR_LENGTH function to measure the string length and applies a WHERE clause to filter the rows. This is a simple, direct scan of the table with a single condition.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "dead6652226a8351b41a7da49e0ca37619d04121e62b05201ac7e630202187f2"
     }
   ]
