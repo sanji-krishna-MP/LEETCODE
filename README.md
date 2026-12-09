@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1732-find-the-highest-altitude) |
+| [1991-find-the-middle-index-in-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1991-find-the-middle-index-in-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -136,4 +137,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1732-find-the-highest-altitude) |
+| [1991-find-the-middle-index-in-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1991-find-the-middle-index-in-array) |
 <!---LeetCode Topics End-->
