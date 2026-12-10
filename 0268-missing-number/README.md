@@ -43,17 +43,17 @@ Outp...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Brute Force Linear Search
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n^2)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 2370 ms, Memory 13.2 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The algorithm checks each integer from 0 to n (inclusive) to see if it appears in the input array. The first integer not found is the missing number. This is straightforward but inefficient for large arrays because each membership test scans the entire list.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
