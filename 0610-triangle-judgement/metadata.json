@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/triangle-judgement",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-10T02:43:16.842Z",
+  "lastUpdated": "2026-12-10T02:43:38.161Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Row-wise Triangle Inequality Check",
       "filename": "v1_solution.sql",
       "filePath": "0610-triangle-judgement/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-10T02:43:16.839Z",
       "runtime": "271 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1) auxiliary",
+      "complexityReasoning": "The query scans each row of the Triangle table exactly once, performing a constant-time check of three inequalities per row. No additional data structures are used beyond the output.",
+      "aiExplanation": "For every row, the query evaluates whether the three side lengths x, y, z satisfy the triangle inequality: the sum of any two sides must be greater than the third. If all three conditions (x+y>z, x+z>y, y+z>x) are true, it outputs 'Yes'; otherwise, it outputs 'No'. This directly implements the mathematical definition of a valid triangle.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "b8109db04a17373e9395b4e730fcedad208660c51d161b035dfd77ea1bed0db4"
     }
   ]
