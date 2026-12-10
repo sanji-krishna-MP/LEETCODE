@@ -46,17 +46,17 @@ Triangle table:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Row-wise Triangle Inequality Check
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1) auxiliary
 - **LeetCode Stats:** Runtime 271 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+For every row, the query evaluates whether the three side lengths x, y, z satisfy the triangle inequality: the sum of any two sides must be greater than the third. If all three conditions (x+y>z, x+z>y, y+z>x) are true, it outputs 'Yes'; otherwise, it outputs 'No'. This directly implements the mathematical definition of a valid triangle.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
