@@ -33,17 +33,17 @@ Return the result table ordered...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Filter and Sort
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N log N)
+- **Space Complexity:** O(N)
 - **LeetCode Stats:** Runtime 261 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution selects movies from the Cinema table that have an odd id and a description not equal to 'boring'. It then orders the matching movies by rating in descending order so the highest-rated movies appear first. This directly implements the problem's requirements using basic SQL filtering and sorting.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
