@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
 ## String
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 ## Monotonic Stack
 |  |
@@ -106,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
@@ -139,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1991-find-the-middle-index-in-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 <!---LeetCode Topics End-->
