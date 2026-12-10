@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0610-triangle-judgement",
+  "problemId": "610",
+  "title": "Triangle Judgement",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/triangle-judgement",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-10T02:43:16.842Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "0610-triangle-judgement/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2213558978",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-10T02:43:16.839Z",
+      "runtime": "271 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "b8109db04a17373e9395b4e730fcedad208660c51d161b035dfd77ea1bed0db4"
+    }
+  ]
+}
