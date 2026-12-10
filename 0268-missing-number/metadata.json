@@ -15,7 +15,7 @@
   "url": "https://leetcode.com/problems/missing-number/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-10T02:07:33.362Z",
+  "lastUpdated": "2026-12-10T02:08:46.082Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -29,7 +29,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Brute Force Linear Search",
       "filename": "v1_solution.py",
       "filePath": "0268-missing-number/solutions/v1_solution.py",
       "language": "Python",
@@ -40,12 +40,12 @@
       "createdAt": "2026-12-10T02:07:33.357Z",
       "runtime": "2370 ms",
       "memory": "13.2 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n^2)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "The outer loop runs n+1 times (where n is len(nums)). For each iteration, the 'in' operator scans the list nums, which takes O(n) time in the worst case. Thus total time is O(n * n) = O(n^2). Only a few integer variables are used, so extra space is constant.",
+      "aiExplanation": "The algorithm checks each integer from 0 to n (inclusive) to see if it appears in the input array. The first integer not found is the missing number. This is straightforward but inefficient for large arrays because each membership test scans the entire list.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "971f35bd3cbef27a2f77f1bd28e3adadde8183e7b90c2c8856f1099e83a08471"
     }
   ]
