@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/not-boring-movies",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-10T02:29:06.206Z",
+  "lastUpdated": "2026-12-10T02:29:31.499Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Filter and Sort",
       "filename": "v1_solution.sql",
       "filePath": "0620-not-boring-movies/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-10T02:29:06.202Z",
       "runtime": "261 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N log N)",
+      "spaceComplexity": "O(N)",
+      "complexityReasoning": "The query performs a full table scan (O(N)) to filter rows where id is odd and description is not 'boring'. The filtered results (up to N rows) are then sorted by rating descending, which typically takes O(M log M) time where M is the number of filtered rows (worst-case M = N). Thus overall time complexity is O(N log N). Space complexity is O(N) for the result set and any temporary sorting buffers.",
+      "aiExplanation": "The solution selects movies from the Cinema table that have an odd id and a description not equal to 'boring'. It then orders the matching movies by rating in descending order so the highest-rated movies appear first. This directly implements the problem's requirements using basic SQL filtering and sorting.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "710729db31fd1ac124a5b8abe05455033e1f02faa95204339d9868f2abc6c5e4"
     }
   ]
