@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0620-not-boring-movies",
+  "problemId": "620",
+  "title": "Not Boring Movies",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/not-boring-movies",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-10T02:29:06.206Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "0620-not-boring-movies/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2213554585",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-10T02:29:06.202Z",
+      "runtime": "261 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "710729db31fd1ac124a5b8abe05455033e1f02faa95204339d9868f2abc6c5e4"
+    }
+  ]
+}
