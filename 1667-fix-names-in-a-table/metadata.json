@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1667-fix-names-in-a-table",
+  "problemId": "1667",
+  "title": "Fix Names in a Table",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/fix-names-in-a-table/",
+  "nextVersion": 1,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-10T07:29:01.681Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": "2026-12-10T07:28:59.661Z",
+    "whatILearned": "i learned how to code correclty , how the sql logic commands works 😂"
+  },
+  "versions": []
+}
