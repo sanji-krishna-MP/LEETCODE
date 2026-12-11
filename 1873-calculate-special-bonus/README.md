@@ -29,17 +29,17 @@ Write a solution to calculate the bonus of each employee. The bonus of an employ
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Conditional Selection with CASE Expression
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(N)
 - **LeetCode Stats:** Runtime 584 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query scans each row in the Employees table once. For every employee, it checks two conditions: the name must not start with 'M' and the employee_id must be odd. If both are true, the bonus equals the salary; otherwise, the bonus is 0. The results are then sorted by employee_id before being returned.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
