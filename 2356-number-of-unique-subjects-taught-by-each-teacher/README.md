@@ -33,17 +33,17 @@ The result format is shown in the following example....
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Group By with Distinct Count
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(N)
 - **LeetCode Stats:** Runtime 1924 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution groups all rows by teacher_id, then for each teacher counts how many different subject_id values appear. The COUNT(DISTINCT subject_id) ensures that if a teacher teaches the same subject multiple times, it is only counted once. The result lists each teacher_id alongside their unique subject count.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
