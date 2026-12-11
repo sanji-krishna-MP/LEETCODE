@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-11T07:31:44.157Z",
+  "lastUpdated": "2026-12-11T07:32:06.956Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-11T07:31:44.152Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N) where N is the number of rows in the Activity table (full scan). With an index on activity_date, it could be O(log N + M) where M is rows in the date range.",
+      "spaceComplexity": "O(N) worst-case for temporary storage during grouping and distinct counting.",
+      "complexityReasoning": "The query scans the Activity table (or uses an index) to find rows within the 30-day window, then groups by activity_date and computes distinct user counts. Without an index, a full table scan is O(N). The grouping and distinct counting may require temporary storage proportional to the number of rows in the window.",
+      "aiExplanation": "The query selects the activity_date (aliased as day) and counts distinct user_ids for each day. It filters rows to only those between June 28, 2019 and July 27, 2019 (inclusive). The GROUP BY clause aggregates rows by day, and COUNT(DISTINCT user_id) ensures each user is counted only once per day. The result shows daily active users for the past 30 days.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "fbfb2d6d87458c4b86ecb6cf24d024a3916ad9f108603f92e7fdc8c48e628243"
     }
   ]
