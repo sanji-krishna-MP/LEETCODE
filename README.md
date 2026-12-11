@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1873-calculate-special-bonus) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Bracket Sequences
 |  |
 | ------- |
