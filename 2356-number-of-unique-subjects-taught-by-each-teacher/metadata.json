@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-11T06:36:42.206Z",
+  "lastUpdated": "2026-12-11T06:37:02.158Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Group By with Distinct Count",
       "filename": "v1_solution.sql",
       "filePath": "2356-number-of-unique-subjects-taught-by-each-teacher/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-11T06:36:42.204Z",
       "runtime": "1924 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(N)",
+      "complexityReasoning": "The query performs a full table scan of the teacher table (N rows) and uses a hash-based aggregation to count distinct subject_id per teacher_id. In the worst case, every row has a unique (teacher_id, subject_id) pair, requiring storage proportional to N.",
+      "aiExplanation": "The solution groups all rows by teacher_id, then for each teacher counts how many different subject_id values appear. The COUNT(DISTINCT subject_id) ensures that if a teacher teaches the same subject multiple times, it is only counted once. The result lists each teacher_id alongside their unique subject count.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "5b85b750181142ec91cbe14e2e52b5e71846a2f03977062ae7932922a2b468c2"
     }
   ]
