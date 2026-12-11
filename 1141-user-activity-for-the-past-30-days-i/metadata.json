@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1141-user-activity-for-the-past-30-days-i",
+  "problemId": "1141",
+  "title": "User Activity for the Past 30 Days I",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-11T07:31:44.157Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Brute Force Approach",
+      "filename": "v1_brute_force_approach.sql",
+      "filePath": "1141-user-activity-for-the-past-30-days-i/solutions/v1_brute_force_approach.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-11T07:31:44.152Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "fbfb2d6d87458c4b86ecb6cf24d024a3916ad9f108603f92e7fdc8c48e628243"
+    }
+  ]
+}
