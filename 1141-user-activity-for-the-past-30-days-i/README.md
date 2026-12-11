@@ -36,12 +36,12 @@ Write a solution to find the daily active user count for a period of 30 days end
 
 - **Language:** MySQL
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N) where N is the number of rows in the Activity table (full scan). With an index on activity_date, it could be O(log N + M) where M is rows in the date range.
+- **Space Complexity:** O(N) worst-case for temporary storage during grouping and distinct counting.
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query selects the activity_date (aliased as day) and counts distinct user_ids for each day. It filters rows to only those between June 28, 2019 and July 27, 2019 (inclusive). The GROUP BY clause aggregates rows by day, and COUNT(DISTINCT user_id) ensures each user is counted only once per day. The result shows daily active users for the past 30 days.
 
 **Source Code:** [solutions/v1_brute_force_approach.sql](solutions/v1_brute_force_approach.sql)
 <!-- LEETHUB:HISTORY_END -->
