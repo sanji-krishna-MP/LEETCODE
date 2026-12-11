@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "2356-number-of-unique-subjects-taught-by-each-teacher",
+  "problemId": "2356",
+  "title": "Number of Unique Subjects Taught by Each Teacher",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-11T06:36:42.206Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "2356-number-of-unique-subjects-taught-by-each-teacher/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2214497890",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-11T06:36:42.204Z",
+      "runtime": "1924 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "5b85b750181142ec91cbe14e2e52b5e71846a2f03977062ae7932922a2b468c2"
+    }
+  ]
+}
