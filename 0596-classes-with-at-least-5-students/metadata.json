@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0596-classes-with-at-least-5-students",
+  "problemId": "596",
+  "title": "Classes With at Least 5 Students",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/classes-with-at-least-5-students/",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-11T06:49:29.594Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Brute-Force-Approach",
+      "filename": "v1_brute_force_approach.sql",
+      "filePath": "0596-classes-with-at-least-5-students/solutions/v1_brute_force_approach.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-11T06:49:29.592Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "6d1acd6da60b2d1c7ef9a28eb76f149ca36bd4ae15aa78c1801ab97e4b83cabf"
+    }
+  ]
+}
