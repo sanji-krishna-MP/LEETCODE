@@ -45,12 +45,12 @@ Courses table:
 
 - **Language:** MySQL
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(K)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution groups all rows in the courses table by the class column. For each class, it counts the number of students (rows). The HAVING clause then keeps only those classes where the count is at least 5. This is a standard SQL aggregation pattern for finding groups meeting a size threshold.
 
 **Source Code:** [solutions/v1_brute_force_approach.sql](solutions/v1_brute_force_approach.sql)
 <!-- LEETHUB:HISTORY_END -->
