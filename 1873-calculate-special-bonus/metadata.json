@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/calculate-special-bonus",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-11T01:42:03.827Z",
+  "lastUpdated": "2026-12-11T01:42:23.331Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Conditional Selection with CASE Expression",
       "filename": "v1_solution.sql",
       "filePath": "1873-calculate-special-bonus/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-11T01:42:03.824Z",
       "runtime": "584 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(N)",
+      "complexityReasoning": "The query performs a full table scan of the Employees table (N rows) to evaluate the CASE condition for each row. The result set contains one row per employee, requiring O(N) output space.",
+      "aiExplanation": "The query scans each row in the Employees table once. For every employee, it checks two conditions: the name must not start with 'M' and the employee_id must be odd. If both are true, the bonus equals the salary; otherwise, the bonus is 0. The results are then sorted by employee_id before being returned.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "32bafbe3d2da53557eac605a2ef3635e72c592c1377fcde1e56d2c54fce8319f"
     }
   ]
