@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/classes-with-at-least-5-students/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-11T06:49:29.594Z",
+  "lastUpdated": "2026-12-11T06:49:42.019Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-11T06:49:29.592Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(K)",
+      "complexityReasoning": "The query scans the courses table once (N rows) to count students per class, then filters groups. Aggregation uses a hash table with one entry per distinct class (K).",
+      "aiExplanation": "The solution groups all rows in the courses table by the class column. For each class, it counts the number of students (rows). The HAVING clause then keeps only those classes where the count is at least 5. This is a standard SQL aggregation pattern for finding groups meeting a size threshold.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "6d1acd6da60b2d1c7ef9a28eb76f149ca36bd4ae15aa78c1801ab97e4b83cabf"
     }
   ]
