@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1729-find-followers-count",
+  "problemId": "1729",
+  "title": "Find Followers Count",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/find-followers-count",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-11T06:41:03.920Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "1729-find-followers-count/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2214501679",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-11T06:41:03.917Z",
+      "runtime": "755 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "73f5f51bf8cd516d75f07e2415c3119bdbab721fafbef546a852cf87bcee2be1"
+    }
+  ]
+}
