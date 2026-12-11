@@ -39,17 +39,17 @@ Followers table...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - GROUP BY Aggregation with Sorting
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N log N) or O(N + K log K)
+- **Space Complexity:** O(K) or O(N)
 - **LeetCode Stats:** Runtime 755 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query counts how many times each user_id appears in the followers table, which represents the number of followers per user. It groups rows by user_id, computes the count for each group, and returns the results sorted by user_id in ascending order. This is a standard SQL aggregation pattern for frequency counting.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
