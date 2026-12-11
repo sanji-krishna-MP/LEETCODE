@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/find-followers-count",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-11T06:41:03.920Z",
+  "lastUpdated": "2026-12-11T06:41:28.356Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "GROUP BY Aggregation with Sorting",
       "filename": "v1_solution.sql",
       "filePath": "1729-find-followers-count/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-11T06:41:03.917Z",
       "runtime": "755 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N log N) or O(N + K log K)",
+      "spaceComplexity": "O(K) or O(N)",
+      "complexityReasoning": "The query scans the followers table once (N rows). Grouping by user_id can use a hash table (O(N) time, O(K) space for K distinct users) followed by sorting the K groups (O(K log K)), or a single sort-based aggregation (O(N log N) time, O(N) space). The ORDER BY user_id requires the final result to be sorted.",
+      "aiExplanation": "The query counts how many times each user_id appears in the followers table, which represents the number of followers per user. It groups rows by user_id, computes the count for each group, and returns the results sorted by user_id in ascending order. This is a standard SQL aggregation pattern for frequency counting.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "73f5f51bf8cd516d75f07e2415c3119bdbab721fafbef546a852cf87bcee2be1"
     }
   ]
