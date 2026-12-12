@@ -36,17 +36,17 @@ We also define poor query perc...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Single-pass aggregation with grouping
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N)
+- **Space Complexity:** O(G)
 - **LeetCode Stats:** Runtime 313 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query groups all rows by query_name. For each group it calculates the average of rating divided by position (quality) and the percentage of rows with rating less than 3 (poor_query_percentage). Both results are rounded to two decimal places. This is done in one scan of the table using standard SQL aggregate functions and a CASE expression.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
