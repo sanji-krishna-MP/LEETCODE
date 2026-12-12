@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1211-queries-quality-and-percentage",
+  "problemId": "1211",
+  "title": "Queries Quality and Percentage",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/queries-quality-and-percentage",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-12T15:59:20.194Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "1211-queries-quality-and-percentage/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2215526707",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-12T15:59:20.191Z",
+      "runtime": "313 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "cd519c57c1cc3fe71b4052eafc450db1c83ab8fd3a899fea1041fefbf838bc6c"
+    }
+  ]
+}
