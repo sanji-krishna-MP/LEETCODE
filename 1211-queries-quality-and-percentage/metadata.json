@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/queries-quality-and-percentage",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-12T15:59:20.194Z",
+  "lastUpdated": "2026-12-12T15:59:40.813Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Single-pass aggregation with grouping",
       "filename": "v1_solution.sql",
       "filePath": "1211-queries-quality-and-percentage/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-12T15:59:20.191Z",
       "runtime": "313 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N)",
+      "spaceComplexity": "O(G)",
+      "complexityReasoning": "The query scans the Queries table once (N rows) and groups by query_name. Aggregations (AVG, SUM, COUNT) are computed per group in a single pass. The hash map or sort buffer for grouping holds at most G distinct query_names, where G ≤ N.",
+      "aiExplanation": "The query groups all rows by query_name. For each group it calculates the average of rating divided by position (quality) and the percentage of rows with rating less than 3 (poor_query_percentage). Both results are rounded to two decimal places. This is done in one scan of the table using standard SQL aggregate functions and a CASE expression.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "cd519c57c1cc3fe71b4052eafc450db1c83ab8fd3a899fea1041fefbf838bc6c"
     }
   ]
