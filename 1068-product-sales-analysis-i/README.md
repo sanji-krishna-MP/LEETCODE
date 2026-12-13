@@ -37,17 +37,17 @@ Table: Product
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Natural Join
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N + M) average (hash join), O(N * M) worst-case (nested loop)
+- **Space Complexity:** O(N + M) for the result set
 - **LeetCode Stats:** Runtime 1080 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution retrieves the product name, year, and price by performing a natural join between the Sales and Product tables. A natural join automatically matches columns with the same name (product_id) and returns only rows where the product exists in both tables. The SELECT clause then projects the required columns: product_name from Product, and year and price from Sales. This yields a list of each product's sales records with their corresponding names.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
