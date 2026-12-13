@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1148-article-views-i) |
 | [1211-queries-quality-and-percentage](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1211-queries-quality-and-percentage) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1729-find-followers-count](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1873-calculate-special-bonus) |
