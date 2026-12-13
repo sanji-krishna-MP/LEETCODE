@@ -38,17 +38,17 @@ This tabl...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Left Join with Null Filter and Group By
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(V + T)
+- **Space Complexity:** O(V)
 - **LeetCode Stats:** Runtime 1286 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution first joins each visit with its corresponding transaction (if any) using a LEFT JOIN. Visits without a matching transaction will have NULL in the transaction columns. The WHERE clause keeps only those visits where transaction_id IS NULL, meaning the customer visited but made no transaction. Finally, it groups the remaining visits by customer_id and counts them to get the number of such visits per customer.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
