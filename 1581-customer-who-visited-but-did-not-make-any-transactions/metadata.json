@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-13T12:17:53.370Z",
+  "lastUpdated": "2026-12-13T12:18:35.937Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Left Join with Null Filter and Group By",
       "filename": "v1_solution.sql",
       "filePath": "1581-customer-who-visited-but-did-not-make-any-transactions/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-13T12:17:53.350Z",
       "runtime": "1286 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(V + T)",
+      "spaceComplexity": "O(V)",
+      "complexityReasoning": "The query performs a LEFT JOIN between Visits (V rows) and Transactions (T rows) on visit_id. Assuming a hash join or merge join, the join takes O(V + T) time. The WHERE clause filters for NULL transaction_id, which is O(V). The GROUP BY customer_id with COUNT(*) uses a hash aggregation, also O(V). Space is dominated by the join result and hash table for grouping, both O(V).",
+      "aiExplanation": "The solution first joins each visit with its corresponding transaction (if any) using a LEFT JOIN. Visits without a matching transaction will have NULL in the transaction columns. The WHERE clause keeps only those visits where transaction_id IS NULL, meaning the customer visited but made no transaction. Finally, it groups the remaining visits by customer_id and counts them to get the number of such visits per customer.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "7e80dcb4b3dcfb1bb22241135ded3a3f82bcac330ecce5b74a8e037557e1d0bf"
     }
   ]
