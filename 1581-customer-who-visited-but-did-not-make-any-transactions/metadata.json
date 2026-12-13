@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1581-customer-who-visited-but-did-not-make-any-transactions",
+  "problemId": "1581",
+  "title": "Customer Who Visited but Did Not Make Any Transactions",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-13T12:17:53.370Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "1581-customer-who-visited-but-did-not-make-any-transactions/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2216128175",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-13T12:17:53.350Z",
+      "runtime": "1286 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "7e80dcb4b3dcfb1bb22241135ded3a3f82bcac330ecce5b74a8e037557e1d0bf"
+    }
+  ]
+}
