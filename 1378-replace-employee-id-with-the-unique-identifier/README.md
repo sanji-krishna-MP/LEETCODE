@@ -40,12 +40,12 @@ Table: EmployeeUNI
 
 - **Language:** MySQL
 - **Submission Status:** Manual Save
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N + M)
+- **Space Complexity:** O(N + M)
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query performs a LEFT JOIN from Employees to EmployeeUNI on the id column, preserving every employee row even when no matching unique_id exists. For each employee, it returns the associated unique_id (or NULL if missing) alongside the employee's name. This directly implements the requirement to replace each employee's id with their unique identifier while keeping all employees in the output.
 
 **Source Code:** [solutions/v1_bruteforce_approach.sql](solutions/v1_bruteforce_approach.sql)
 <!-- LEETHUB:HISTORY_END -->
