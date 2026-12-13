@@ -38,17 +38,17 @@ empId is the column of unique values fo...
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Left Join with Filter
 
 - **Language:** MySQL
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(N + M)
+- **Space Complexity:** O(N + M)
 - **LeetCode Stats:** Runtime 680 ms, Memory 0B
 
 **Explanation:**
 
-_No AI explanation added yet._
+The query selects employee names and their bonuses by left joining the employee table with the bonus table on empid. This ensures all employees appear even if they lack a bonus record. The WHERE clause keeps only rows where the bonus is less than 1000 or is NULL, thus including employees without any bonus.
 
 **Source Code:** [solutions/v1_solution.sql](solutions/v1_solution.sql)
 <!-- LEETHUB:HISTORY_END -->
