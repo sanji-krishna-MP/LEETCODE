@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0584-find-customer-referee) |
 | [0610-triangle-judgement](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0620-not-boring-movies) |
+| [1068-product-sales-analysis-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1148-article-views-i) |
 | [1211-queries-quality-and-percentage](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1211-queries-quality-and-percentage) |
 | [1729-find-followers-count](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1729-find-followers-count) |
