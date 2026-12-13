@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-13T11:14:04.723Z",
+  "lastUpdated": "2026-12-13T11:14:19.449Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-13T11:14:04.720Z",
       "runtime": null,
       "memory": null,
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N + M)",
+      "spaceComplexity": "O(N + M)",
+      "complexityReasoning": "Assuming a hash join or indexed join, the database can match rows in linear time relative to the sizes of the two tables (N rows in Employees, M rows in EmployeeUNI). The result set and any temporary hash tables require space proportional to the input sizes.",
+      "aiExplanation": "The query performs a LEFT JOIN from Employees to EmployeeUNI on the id column, preserving every employee row even when no matching unique_id exists. For each employee, it returns the associated unique_id (or NULL if missing) alongside the employee's name. This directly implements the requirement to replace each employee's id with their unique identifier while keeping all employees in the output.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "8315484aeb172e487219cf7ab6185293db023a526b2e0d3dd9cd202ce0b11b86"
     }
   ]
