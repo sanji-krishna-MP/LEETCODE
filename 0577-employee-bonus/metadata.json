@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/employee-bonus",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-13T13:07:43.996Z",
+  "lastUpdated": "2026-12-13T13:08:15.120Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Left Join with Filter",
       "filename": "v1_solution.sql",
       "filePath": "0577-employee-bonus/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-13T13:07:43.993Z",
       "runtime": "680 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N + M)",
+      "spaceComplexity": "O(N + M)",
+      "complexityReasoning": "The left join scans the employee table (N rows) and the bonus table (M rows) to combine matching empids. The WHERE clause then filters the joined result in linear time. The join itself may require temporary storage proportional to the combined rows.",
+      "aiExplanation": "The query selects employee names and their bonuses by left joining the employee table with the bonus table on empid. This ensures all employees appear even if they lack a bonus record. The WHERE clause keeps only rows where the bonus is less than 1000 or is NULL, thus including employees without any bonus.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "d689e8e7f21dd5d0ebd229c177eaa85e53ab406d1a8863007fa5f52dced2f161"
     }
   ]
