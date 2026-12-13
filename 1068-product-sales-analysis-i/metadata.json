@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/product-sales-analysis-i",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-13T11:17:33.445Z",
+  "lastUpdated": "2026-12-13T11:17:54.471Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Natural Join",
       "filename": "v1_solution.sql",
       "filePath": "1068-product-sales-analysis-i/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-13T11:17:33.442Z",
       "runtime": "1080 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N + M) average (hash join), O(N * M) worst-case (nested loop)",
+      "spaceComplexity": "O(N + M) for the result set",
+      "complexityReasoning": "The query joins the Sales table (N rows) with the Product table (M rows) on their common column (product_id). Modern databases typically use a hash join or merge join, giving linear time in the size of the inputs. The output contains one row per matching pair, so space is proportional to the combined input sizes.",
+      "aiExplanation": "The solution retrieves the product name, year, and price by performing a natural join between the Sales and Product tables. A natural join automatically matches columns with the same name (product_id) and returns only rows where the product exists in both tables. The SELECT clause then projects the required columns: product_name from Product, and year and price from Sales. This yields a list of each product's sales records with their corresponding names.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "c85a123eeb71e08c227d2af53322d16135b7bed056f1f63bf2d97404ed135e3c"
     }
   ]
