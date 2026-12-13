@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1378-replace-employee-id-with-the-unique-identifier",
+  "problemId": "1378",
+  "title": "Replace Employee ID With The Unique Identifier",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-13T11:14:04.723Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "BruteForce_approach",
+      "filename": "v1_bruteforce_approach.sql",
+      "filePath": "1378-replace-employee-id-with-the-unique-identifier/solutions/v1_bruteforce_approach.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": null,
+      "submissionStatus": "Manual Save",
+      "sourceType": "manual_editor_save",
+      "createdAt": "2026-12-13T11:14:04.720Z",
+      "runtime": null,
+      "memory": null,
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "8315484aeb172e487219cf7ab6185293db023a526b2e0d3dd9cd202ce0b11b86"
+    }
+  ]
+}
