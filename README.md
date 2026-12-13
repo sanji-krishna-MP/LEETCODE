@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0577-employee-bonus](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0584-find-customer-referee) |
 | [0610-triangle-judgement](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0620-not-boring-movies) |
