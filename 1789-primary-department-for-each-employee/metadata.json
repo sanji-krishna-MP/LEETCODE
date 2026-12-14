@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "1789-primary-department-for-each-employee",
+  "problemId": "1789",
+  "title": "Primary Department for Each Employee",
+  "difficulty": "Easy",
+  "topics": [
+    "Database"
+  ],
+  "url": "https://leetcode.com/problems/primary-department-for-each-employee",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-14T03:16:56.977Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.sql",
+      "filePath": "1789-primary-department-for-each-employee/solutions/v1_solution.sql",
+      "language": "MySQL",
+      "extension": ".sql",
+      "submissionId": "2216515176",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-14T03:16:56.972Z",
+      "runtime": "605 ms",
+      "memory": "0B",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "c458b372e5418cacdec3a74041966b83702350c60c7cb72cd1e4455d40517081"
+    }
+  ]
+}
