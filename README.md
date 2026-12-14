@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1729-find-followers-count](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
+| [1789-primary-department-for-each-employee](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1873-calculate-special-bonus) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Bracket Sequences
