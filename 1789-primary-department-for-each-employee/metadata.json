@@ -10,7 +10,7 @@
   "url": "https://leetcode.com/problems/primary-department-for-each-employee",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-14T03:16:56.977Z",
+  "lastUpdated": "2026-12-14T03:17:36.750Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -24,7 +24,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Grouping with Conditional Aggregation",
       "filename": "v1_solution.sql",
       "filePath": "1789-primary-department-for-each-employee/solutions/v1_solution.sql",
       "language": "MySQL",
@@ -35,12 +35,12 @@
       "createdAt": "2026-12-14T03:16:56.972Z",
       "runtime": "605 ms",
       "memory": "0B",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(N) average (hash aggregation) or O(N log N) worst-case (sort-based aggregation), where N is the number of rows in the Employee table",
+      "spaceComplexity": "O(M), where M is the number of distinct employees (groups)",
+      "complexityReasoning": "The query scans the Employee table once (O(N)). Grouping by employee_id can be done with a hash table in O(N) average time and O(M) space, or with sorting in O(N log N) time. The conditional expressions are evaluated per row in constant time.",
+      "aiExplanation": "The solution groups all rows by employee_id. For each employee, it checks if they have only one department (COUNT = 1); if so, that department is returned. Otherwise, it selects the department where primary_flag is 'Y' by using a CASE expression inside MAX, which ignores NULLs and picks the primary department. This efficiently handles both single-department and multi-department employees in a single pass.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "c458b372e5418cacdec3a74041966b83702350c60c7cb72cd1e4455d40517081"
     }
   ]
