@@ -48,11 +48,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1991-find-the-middle-index-in-array) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0010-regular-expression-matching) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
