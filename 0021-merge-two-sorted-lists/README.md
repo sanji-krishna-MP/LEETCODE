@@ -46,17 +46,17 @@ Constraints:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Iterative Two-Pointer Merge with Dummy Node
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n + m)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 1 ms, Memory 12.2 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The algorithm creates a dummy head to avoid special‑case handling for the first node. It then walks through both lists simultaneously, always linking the smaller current node to the merged list and advancing that list's pointer. When one list is exhausted, the remainder of the other list is appended directly. Finally, the node after dummy is returned as the head of the merged sorted list.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
