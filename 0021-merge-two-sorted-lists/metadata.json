@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/merge-two-sorted-lists",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-17T17:19:54.610Z",
+  "lastUpdated": "2026-12-17T17:21:19.767Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -25,7 +25,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Iterative Two-Pointer Merge with Dummy Node",
       "filename": "v1_solution.py",
       "filePath": "0021-merge-two-sorted-lists/solutions/v1_solution.py",
       "language": "Python",
@@ -33,15 +33,15 @@
       "submissionId": "2219329069",
       "submissionStatus": "Accepted",
       "sourceType": "auto_submission",
-      "createdAt": "2026-12-17T17:19:54.606Z",
+      "createdAt": "2026-12-17T17:19:51.858Z",
       "runtime": "1 ms",
       "memory": "12.2 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n + m)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "Each node from both input lists is visited exactly once, so the total work is proportional to the sum of their lengths. Only a few pointer variables (dummy, current) are allocated regardless of input size, giving constant auxiliary space.",
+      "aiExplanation": "The algorithm creates a dummy head to avoid special‑case handling for the first node. It then walks through both lists simultaneously, always linking the smaller current node to the merged list and advancing that list's pointer. When one list is exhausted, the remainder of the other list is appended directly. Finally, the node after dummy is returned as the head of the merged sorted list.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "7a6a955eb4b3d2a2fe361a7312882547b2e6ea7c7437c965d60fa504bb83207b"
     }
   ]
