@@ -46,7 +46,7 @@ Constraints:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Iterative Two-Pointer Merge with Dummy Node
+### V1 - Iterative Merge with Dummy Node
 
 - **Language:** Python
 - **Submission Status:** Accepted
@@ -56,7 +56,7 @@ Constraints:
 
 **Explanation:**
 
-The algorithm creates a dummy head to avoid special‑case handling for the first node. It then walks through both lists simultaneously, always linking the smaller current node to the merged list and advancing that list's pointer. When one list is exhausted, the remainder of the other list is appended directly. Finally, the node after dummy is returned as the head of the merged sorted list.
+A dummy node simplifies handling empty lists. We compare the current nodes of both lists, link the smaller one to the merged list, and advance that list's pointer. After one list is exhausted, the remainder of the other list is appended. The merged list starts at dummy.next.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
