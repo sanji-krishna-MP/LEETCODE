@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0010-regular-expression-matching) |
+| [0021-merge-two-sorted-lists](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0021-merge-two-sorted-lists) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 ## Hash Table
 |  |
@@ -165,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0026-remove-duplicates-from-sorted-array) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
