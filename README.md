@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0021-merge-two-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0025-reverse-nodes-in-k-group) |
 | [0394-decode-string](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0394-decode-string) |
 ## Hash Table
 |  |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0021-merge-two-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0025-reverse-nodes-in-k-group) |
 ## Backtracking
 |  |
 | ------- |
