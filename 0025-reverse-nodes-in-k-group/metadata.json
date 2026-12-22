@@ -11,7 +11,7 @@
   "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-22T16:22:35.044Z",
+  "lastUpdated": "2026-12-22T16:22:54.254Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -25,7 +25,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Iterative Group Reversal with Dummy Node",
       "filename": "v1_solution.py",
       "filePath": "0025-reverse-nodes-in-k-group/solutions/v1_solution.py",
       "language": "Python",
@@ -36,12 +36,12 @@
       "createdAt": "2026-12-22T16:22:35.041Z",
       "runtime": "2 ms",
       "memory": "13.8 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "Each node is visited at most twice: once by getKth to check group boundaries and once during the in-place reversal. The algorithm uses only a constant number of pointers (dummy, group_prev, kth, prev, curr, tmp) regardless of input size.",
+      "aiExplanation": "The solution processes the linked list in chunks of size k. For each chunk, it first verifies there are k nodes remaining using a helper (getKth). It then reverses the chunk in-place by iteratively flipping pointers, starting with the node after the chunk as the initial 'prev'. After reversal, it reconnects the reversed chunk to the previous part of the list and advances the group pointer to the tail of the reversed chunk. This repeats until fewer than k nodes remain, which are left as-is.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "3303327cee14b3b7242f7bae1be0bae3d50b2328dff8622186eb955a617cb958"
     }
   ]
