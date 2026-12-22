@@ -41,17 +41,17 @@ Constraints:
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Iterative Group Reversal with Dummy Node
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 2 ms, Memory 13.8 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The solution processes the linked list in chunks of size k. For each chunk, it first verifies there are k nodes remaining using a helper (getKth). It then reverses the chunk in-place by iteratively flipping pointers, starting with the node after the chunk as the initial 'prev'. After reversal, it reconnects the reversed chunk to the previous part of the list and advances the group pointer to the tail of the reversed chunk. This repeats until fewer than k nodes remain, which are left as-is.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
