@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0724-find-pivot-index) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
