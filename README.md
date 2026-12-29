@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0048-rotate-image) |
 | [0268-missing-number](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/1588-sum-of-all-odd-length-subarrays) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0051-n-queens) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanji-krishna-MP/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0051-n-queens) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/sanji-krishna-MP/LEETCODE/tree/main/0048-rotate-image) |
 <!---LeetCode Topics End-->
