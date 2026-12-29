@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "problemSlug": "0048-rotate-image",
+  "problemId": "48",
+  "title": "Rotate Image",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Math",
+    "Matrix"
+  ],
+  "url": "https://leetcode.com/problems/rotate-image",
+  "nextVersion": 2,
+  "revisitCount": 0,
+  "lastUpdated": "2026-12-29T16:42:02.781Z",
+  "notes": {
+    "approachExplanation": "",
+    "futureImprovements": "",
+    "importantObservations": "",
+    "keyConcepts": "",
+    "mistakesMade": "",
+    "updatedAt": null,
+    "whatILearned": ""
+  },
+  "versions": [
+    {
+      "versionNumber": 1,
+      "versionLabel": "V1",
+      "approachName": "Solution",
+      "filename": "v1_solution.py",
+      "filePath": "0048-rotate-image/solutions/v1_solution.py",
+      "language": "Python",
+      "extension": ".py",
+      "submissionId": "2227572146",
+      "submissionStatus": "Accepted",
+      "sourceType": "auto_submission",
+      "createdAt": "2026-12-29T16:42:02.778Z",
+      "runtime": "0 ms",
+      "memory": "12.2 MB",
+      "timeComplexity": null,
+      "spaceComplexity": null,
+      "complexityReasoning": null,
+      "aiExplanation": null,
+      "aiComparison": null,
+      "aiStatus": "none",
+      "codeHash": "93dcff28c283e79f91bbdc5807dda08d751fa07a4c15011f952287595cdae959"
+    }
+  ]
+}
