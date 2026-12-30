@@ -12,7 +12,7 @@
   "url": "https://leetcode.com/problems/container-with-most-water",
   "nextVersion": 2,
   "revisitCount": 0,
-  "lastUpdated": "2026-12-30T17:05:35.448Z",
+  "lastUpdated": "2026-12-30T17:05:50.513Z",
   "notes": {
     "approachExplanation": "",
     "futureImprovements": "",
@@ -26,7 +26,7 @@
     {
       "versionNumber": 1,
       "versionLabel": "V1",
-      "approachName": "Solution",
+      "approachName": "Two Pointers (Greedy)",
       "filename": "v1_solution.py",
       "filePath": "0011-container-with-most-water/solutions/v1_solution.py",
       "language": "Python",
@@ -37,12 +37,12 @@
       "createdAt": "2026-12-30T17:05:35.443Z",
       "runtime": "137 ms",
       "memory": "20.5 MB",
-      "timeComplexity": null,
-      "spaceComplexity": null,
-      "complexityReasoning": null,
-      "aiExplanation": null,
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)",
+      "complexityReasoning": "The two pointers traverse the array from both ends towards the center, each moving at most n steps. Only constant extra space is used for variables.",
+      "aiExplanation": "The algorithm starts with the widest container (leftmost and rightmost lines). At each step, it calculates the area and updates the maximum. Then it moves the pointer pointing to the shorter line inward because moving the taller line cannot increase the area (the height is limited by the shorter line). This greedy choice ensures we explore all potential larger areas efficiently.",
       "aiComparison": null,
-      "aiStatus": "none",
+      "aiStatus": "completed",
       "codeHash": "bf684a22089edcc0b2cd3e9c87465e23816b89a4827cde3ec44604f69ecc016e"
     }
   ]
