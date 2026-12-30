@@ -29,17 +29,17 @@ Explanation: The above vertical lines are represented by array [1,8,6,2,5,4,8,3,
 <!-- LEETHUB:HISTORY_START -->
 ## Solution History
 
-### V1 - Solution
+### V1 - Two Pointers (Greedy)
 
 - **Language:** Python
 - **Submission Status:** Accepted
-- **Time Complexity:** _Pending analysis_
-- **Space Complexity:** _Pending analysis_
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
 - **LeetCode Stats:** Runtime 137 ms, Memory 20.5 MB
 
 **Explanation:**
 
-_No AI explanation added yet._
+The algorithm starts with the widest container (leftmost and rightmost lines). At each step, it calculates the area and updates the maximum. Then it moves the pointer pointing to the shorter line inward because moving the taller line cannot increase the area (the height is limited by the shorter line). This greedy choice ensures we explore all potential larger areas efficiently.
 
 **Source Code:** [solutions/v1_solution.py](solutions/v1_solution.py)
 <!-- LEETHUB:HISTORY_END -->
